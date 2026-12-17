@@ -30,10 +30,10 @@
 | Category | Functions | Supported Types |
 |---|---|---|
 | **Basic counts & sums** | `shihu_count`, `shihu_null_count`, `shihu_sum`, `shihu_mean`, `shihu_min`, `shihu_max`, `shihu_range` | `float8[]`, `bigint[]`, `int4[]`, `numeric[]` |
-| **Dispersion & shape** | `shihu_var_samp`, `shihu_var_pop`, `shihu_stddev_samp`, `shihu_stddev_pop`, `shihu_mad`, `shihu_cv`, `shihu_skewness`, `shihu_kurtosis` | `float8[]`, `bigint[]`, `int4[]`, `numeric[]` |
-| **Quantiles & order stats** | `shihu_median`, `shihu_percentile_cont`, `shihu_percentile_disc`, `shihu_percentiles`, `shihu_iqr`, `shihu_trimmed_mean`, `shihu_winsorized_mean` | `float8[]`, `bigint[]`, `int4[]`, `numeric[]` |
-| **Weighted & categorical** | `shihu_weighted_mean`, `shihu_mode` | `float8[]`, `bigint[]`, `int4[]`, `numeric[]` (`shihu_mode` also supports `text[]`) |
-| **All-in-one & distribution** | `shihu_summary` (10 metrics in 1 pass + 1 sort), `shihu_histogram` (equal-width & custom breaks) | `float8[]`, `bigint[]`, `int4[]`, `numeric[]` |
+| **Dispersion & spread** | `shihu_var_samp`, `shihu_var_pop`, `shihu_stddev_samp`, `shihu_stddev_pop`, `shihu_mad` | `float8[]`, `bigint[]`, `int4[]`, `numeric[]` |
+| **Quantiles & order stats** | `shihu_median`, `shihu_percentile`, `shihu_percentiles`, `shihu_iqr`, `shihu_trimmed_mean` | `float8[]`, `bigint[]`, `int4[]`, `numeric[]` |
+| **Weighted & categorical** | `shihu_weighted_mean`, `shihu_mode` | `float8[]`, `bigint[]`, `int4[]`, `numeric[]` (`shihu_weighted_mean` supports both `numeric[], numeric[]` and `numeric[], float8[]`; `shihu_mode` also supports `text[]`) |
+| **All-in-one & distribution** | `shihu_summary` (10 metrics in 1 pass + 1 sort), `shihu_histogram` (auto-range & explicit `[min_val, max_val]` equal-width bins) | `float8[]`, `bigint[]`, `int4[]`, `numeric[]` |
 | **Cross-row rollup** | `shihu_concat_agg(anycompatiblearray)` | Any array type |
 
 ---
