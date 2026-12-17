@@ -7,3 +7,4 @@ CONTRIBUTORS.md  Human & AI contributor credits
 LICENSE          PostgreSQL License
 src/             Rust extension source (lib.rs, stats.rs, numeric_fast.rs)
 examples/        Self-contained SQL functional verification scenarios
+assets/          Visual identity assets (shihu-logo.png)

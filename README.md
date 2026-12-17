@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/shihu-logo.png" alt="shihu (石虎) logo" width="220" />
+</p>
+
 # shihu（石虎）
 
 **Zero-unnest exact array statistics and distribution analysis for PostgreSQL 19 (Rust / `pgrx`).**
