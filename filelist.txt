@@ -1,0 +1,9 @@
+Cargo.toml       Rust/pgrx crate manifest (shihu v0.1.0, PostgreSQL License)
+Cargo.lock       Locked dependency versions (pgrx 0.19.5)
+shihu.control    PostgreSQL extension control file
+README.md        Project overview, function reference, quick start, build instructions
+BENCHMARK.md     Full single-core & parallel benchmark results (PG 19.0, Rocky Linux 10.3 x86_64)
+CONTRIBUTORS.md  Human & AI contributor credits
+LICENSE          PostgreSQL License
+src/             Rust extension source (lib.rs, stats.rs, numeric_fast.rs)
+examples/        Self-contained SQL functional verification scenarios

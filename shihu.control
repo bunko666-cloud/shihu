@@ -1,0 +1,6 @@
+comment = 'shihu (石虎): zero-unnest exact array statistics and distribution analysis for PostgreSQL'
+default_version = '@CARGO_VERSION@'
+module_pathname = '$libdir/shihu'
+relocatable = true
+superuser = true
+trusted = false
