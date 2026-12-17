@@ -1,1 +1,2 @@
 shihu-logo.png  Official shihu (石虎) hexagonal sticker logo (512x512 PNG, golden-amber Taiwanese leopard cat + histogram/distribution curve)
+shihu-hero.png  Official shihu (石虎) 16:9 blog hero banner (1280x720 PNG, leaping golden-amber Taiwanese leopard cat + distribution curve)
